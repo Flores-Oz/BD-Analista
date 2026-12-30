@@ -1,0 +1,700 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Future//Oscar Analista 60//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Analista de datos - 60 días
+BEGIN:VEVENT
+UID:analista-2026-12-26-1@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Día 1 · El pago extra de Q100
+DESCRIPTION:Granularidad y conciliación · 60 minutos\nEn XEL aparece un p
+ ago adicional por Q100 de insumos el 30 de noviembre de 2026. El presupues
+ to se mantiene. Antes de ejecutar SQL\, predice gasto\, desviación y ejec
+ ución de XEL y del consolidado. Luego comprueba tu predicción con el lab
+ oratorio.\n\nTu predicción\, la consulta\, el resultado y una recomendaci
+ ón breve.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-2@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Día 2 · Qué representa una fila
+DESCRIPTION:Granularidad y conciliación · 60 minutos\nMuestra el detalle 
+ de XEL en noviembre antes de agruparlo. Identifica la clave de gastos\, la
+  de presupuestos y la del informe. Cuenta cuántas veces aparece el presup
+ uesto.\n\nTres claves y una explicación de la repetición.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-3@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Día 3 · Cierre mensual desde cero
+DESCRIPTION:Granularidad y conciliación · 60 minutos\nConstruye una fila 
+ por agencia y mes presupuestado sin mirar la solución. Incluye GUA en sep
+ tiembre aunque no tenga pagos. Para DBA\, guarda el plan de ejecución.\n\
+ nConsulta y comprobación del número de filas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-4@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Día 4 · Pagos sin presupuesto
+DESCRIPTION:Granularidad y conciliación · 60 minutos\nCalcula los totales
+  de cada fuente por separado. Dentro de una transacción simula un pago en
+  un mes sin fila de presupuesto\, detecta la excepción y revierte el camb
+ io.\n\nUna consulta de control y la diferencia entre una asignación de Q0
+  y una ausente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-5@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Día 5 · Tres indicadores
+DESCRIPTION:Granularidad y conciliación · 60 minutos\nCalcula desviación
+  en Q\, porcentaje de ejecución y variación mensual del gasto. Explica q
+ ué sucede con el primer mes y con un denominador cero.\n\nTres indicadore
+ s con definición\, unidad y tratamiento de casos límite.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-6@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Día 6 · Defensa ante gerencia
+DESCRIPTION:Granularidad y conciliación · 60 minutos\nCompara octubre con
+ tra noviembre. Separa el cambio por agencia y por rubro. Explica por qué 
+ un JOIN correcto puede inflar un presupuesto.\n\nUn mensaje de hasta 80 pa
+ labras con cifras\, limitación y acción.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-7@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Día 7 · Día flexible · Repaso o descanso
+DESCRIPTION:Granularidad y conciliación · Opcional\nRecupera una práctic
+ a pendiente o descansa. Si dispones de 20 minutos\, explica sin mirar tus 
+ apuntes el tema que más te costó esta semana.\n\nAnota una duda para la 
+ siguiente sesión.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-8@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Día 8 · CTE y etapas del cálculo
+DESCRIPTION:SQL analítico · 60 minutos\nDivide el cierre en etapas con WI
+ TH. Escribe qué representa una fila al final de cada etapa. Para DBA\, co
+ mpara el plan con el del día 3.\n\nConsulta y recuento de filas por etapa
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-9@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Día 9 · LAG por agencia
+DESCRIPTION:SQL analítico · 60 minutos\nRecupera el gasto anterior de cad
+ a agencia y calcula la variación. Comprueba el resultado de una agencia a
+  mano.\n\nDos meses consecutivos y la fórmula aplicada.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-10@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Día 10 · Meses faltantes
+DESCRIPTION:SQL analítico · 60 minutos\nEn una muestra de prueba crea dat
+ os de enero y marzo sin febrero. Decide cuándo la fila anterior represent
+ a el mes calendario anterior.\n\nUn caso que falle con la consulta inicial
+  y el ajuste propuesto.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-11@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Día 11 · Ranking mensual
+DESCRIPTION:SQL analítico · 60 minutos\nCompara ROW_NUMBER\, RANK y DENSE
+ _RANK. Ordena las agencias dentro de cada mes por gasto pagado.\n\nJustifi
+ cación de la función que elegirías para puestos compartidos sin saltos.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-12@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Día 12 · Empates y controles
+DESCRIPTION:SQL analítico · 60 minutos\nUsa el bloque de pruebas del labo
+ ratorio. Predice los puestos y la variación del mes con historial incompl
+ eto. Comprueba que la prueba no alteró los datos originales.\n\nTabla con
+  resultado esperado y observado.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-13@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Día 13 · Entrevista 1 · SQL
+DESCRIPTION:SQL analítico · 60 minutos\nReconstruye el cierre sin consult
+ ar la referencia. Defiende en cinco minutos el tratamiento de duplicados\,
+  ceros\, meses ausentes y empates.\n\nConsulta única y respuestas de entr
+ evista.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-14@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Día 14 · Día flexible · Repaso o descanso
+DESCRIPTION:SQL analítico · Opcional\nRecupera una práctica pendiente o 
+ descansa. Si dispones de 20 minutos\, explica sin mirar tus apuntes el tem
+ a que más te costó esta semana.\n\nAnota una duda para la siguiente sesi
+ ón.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-15@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Día 15 · Excel · importar datos
+DESCRIPTION:Excel y Power Query · 60 minutos\nImporta gastos y presupuesto
+ s desde los CSV de la guía. Mantén ambas fuentes separadas. Compara recu
+ entos e importes con los originales.\n\nLibro con dos tablas de origen y t
+ otales de control.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-16@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Día 16 · Tipos y fechas
+DESCRIPTION:Excel y Power Query · 60 minutos\nFija los tipos de datos en P
+ ower Query. Genera una clave mensual que conserve el año. Comprueba dos f
+ echas del mismo mes en años distintos.\n\nDos ejemplos y los pasos aplica
+ dos.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-17@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Día 17 · Agrupar pagos
+DESCRIPTION:Excel y Power Query · 60 minutos\nCrea una consulta de referen
+ cia\, conserva solo pagos y agrupa por mes y agencia. Comprueba el total p
+ agado de noviembre.\n\nTabla mensual y control contra la fuente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-18@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Día 18 · Combinar consultas
+DESCRIPTION:Excel y Power Query · 60 minutos\nComprueba la unicidad del pr
+ esupuesto. Combina con pagos por las dos claves y revisa las filas sin cor
+ respondencia de ambos lados.\n\nCierre y tabla de excepciones.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-19@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Día 19 · Tabla dinámica
+DESCRIPTION:Excel y Power Query · 60 minutos\nResume gasto y presupuesto p
+ or agencia y mes. Calcula la ejecución consolidada y contrástala con el 
+ promedio de porcentajes.\n\nTabla dinámica y explicación de la diferenci
+ a.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-20@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Día 20 · Actualizar diciembre
+DESCRIPTION:Excel y Power Query · 60 minutos\nAñade a copias de los oríg
+ enes un presupuesto de Q900 y un pago de Q700 de diciembre para TOT. Actua
+ liza todo y verifica que noviembre se mantenga.\n\nCierre antes y después
+  de la actualización.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-21@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Día 21 · Día flexible · Repaso o descanso
+DESCRIPTION:Excel y Power Query · Opcional\nRecupera una práctica pendien
+ te o descansa. Si dispones de 20 minutos\, explica sin mirar tus apuntes e
+ l tema que más te costó esta semana.\n\nAnota una duda para la siguiente
+  sesión.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-22@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Día 22 · Dimensiones en Power BI
+DESCRIPTION:Power BI y DAX · 60 minutos\nCarga los dos CSV. Construye DimA
+ gencia y DimMes con claves únicas. Incluye en gastos la clave del mes.\n\
+ nCaptura o descripción de las claves y los tipos.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-23@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Día 23 · Relaciones del modelo
+DESCRIPTION:Power BI y DAX · 60 minutos\nRelaciona ambas dimensiones con l
+ as dos tablas de hechos. Prueba un filtro de mes y uno de agencia en ambas
+  fuentes.\n\nEsquema con cardinalidad y dirección de filtro.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-24@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Día 24 · Primeras medidas DAX
+DESCRIPTION:Power BI y DAX · 60 minutos\nCrea medidas de gasto pagado\, pr
+ esupuesto\, ejecución y desviación. Comprueba la ejecución con presupue
+ sto cero.\n\nLas cuatro medidas y un caso límite.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-25@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Día 25 · Contexto de filtro
+DESCRIPTION:Power BI y DAX · 60 minutos\nCompara noviembre completo y novi
+ embre filtrado por XEL. Explica por qué cambia una medida y qué aporta C
+ ALCULATE.\n\nResultados bajo los dos filtros.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-26@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Día 26 · Matriz de desvíos
+DESCRIPTION:Power BI y DAX · 60 minutos\nConstruye una matriz por mes y ag
+ encia. Señala excesos de presupuesto sin depender únicamente del color. 
+ Comprueba el total.\n\nCaptura y conclusión para gerencia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-27@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Día 27 · Seguridad por filas
+DESCRIPTION:Power BI y DAX · 60 minutos\nConfigura un rol de práctica lim
+ itado a XEL. Comprueba con Ver como qué ocurre con totales\, detalles y s
+ egmentadores.\n\nPrueba del rol y un intento de ver otra agencia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-28@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Día 28 · Día flexible · Repaso o descanso
+DESCRIPTION:Power BI y DAX · Opcional\nRecupera una práctica pendiente o 
+ descansa. Si dispones de 20 minutos\, explica sin mirar tus apuntes el tem
+ a que más te costó esta semana.\n\nAnota una duda para la siguiente sesi
+ ón.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-29@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Día 29 · Media y mediana
+DESCRIPTION:Estadística aplicada · 60 minutos\nAnaliza seis precios en Q 
+ de 195\, 199\, 200\, 200\, 206 y 1190. Elige una referencia para negociar 
+ y explica qué representa.\n\nDos cálculos y un criterio de compra.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-30@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Día 30 · Dispersión
+DESCRIPTION:Estadística aplicada · 60 minutos\nCalcula el rango\, los cua
+ rtiles y el rango intercuartílico de los seis precios del día 29. Indica
+  la convención usada.\n\nResumen descriptivo con unidades.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-31@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Día 31 · Valores atípicos
+DESCRIPTION:Estadística aplicada · 60 minutos\nCompara media y mediana co
+ n y sin Q1190. Explica qué comprobarías antes de descartar la observaci
+ ón.\n\nAnálisis de sensibilidad y regla documentada.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-32@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Día 32 · Sesgo de selección
+DESCRIPTION:Estadística aplicada · 60 minutos\nEvalúa qué faltaría par
+ a generalizar seis tiendas en línea a toda Guatemala. Propón un muestreo
+  con regiones y tipos de comercio.\n\nDos sesgos y una mejora por cada uno
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-33@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Día 33 · Correlación y causalidad
+DESCRIPTION:Estadística aplicada · 60 minutos\nSe observa una correlació
+ n de −0.72 entre publicidad y precio. Propón causas alternativas y un d
+ iseño para ponerlas a prueba.\n\nUna hipótesis verificable y sus límite
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-34@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Día 34 · Recomendación de compra
+DESCRIPTION:Estadística aplicada · 60 minutos\nRedacta una recomendación
+  usando los seis precios. Distingue hechos observados\, incertidumbre y pr
+ óximos pasos.\n\nTexto ejecutivo de hasta 80 palabras.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-35@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Día 35 · Día flexible · Repaso o descanso
+DESCRIPTION:Estadística aplicada · Opcional\nRecupera una práctica pendi
+ ente o descansa. Si dispones de 20 minutos\, explica sin mirar tus apuntes
+  el tema que más te costó esta semana.\n\nAnota una duda para la siguien
+ te sesión.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-36@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Día 36 · Pandas · primer notebook
+DESCRIPTION:Python y Pandas · 60 minutos\nAbre capturas.csv en Jupyter o C
+ olab. Inspecciona tipos\, filas y valores distintos por tienda. Conserva u
+ na copia original.\n\nNotebook que se ejecute desde cero.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-37@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Día 37 · Precios como números
+DESCRIPTION:Python y Pandas · 60 minutos\nLimpia símbolos y decimales en 
+ otra columna. Distingue valores ilegibles de ceros y precios positivos.\n\
+ nTabla con texto original\, valor convertido y estado.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-38@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Día 38 · Productos equivalentes
+DESCRIPTION:Python y Pandas · 60 minutos\nNormaliza las presentaciones Atl
+ as de 500 g. Justifica si 0.5 kg y 2 × 500 g son comparables con el paque
+ te individual.\n\nReglas de equivalencia y casos rechazados.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-39@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Día 39 · Reintentos y duplicados
+DESCRIPTION:Python y Pandas · 60 minutos\nInspecciona los eventos repetido
+ s. Distingue un reintento de una nueva captura legítima.\n\nRegla de dedu
+ plicación y filas afectadas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-40@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Día 40 · Comparación diaria
+DESCRIPTION:Python y Pandas · 60 minutos\nCompara A y B solo en días con 
+ ofertas válidas\, disponibles y equivalentes. Calcula la diferencia A men
+ os B.\n\nFecha\, ambos precios y diferencia en Q.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-41@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Día 41 · Auditoría de exclusiones
+DESCRIPTION:Python y Pandas · 60 minutos\nAsigna un motivo a cada exclusi
+ ón. Comprueba que las filas utilizadas más las excluidas explican todas 
+ las recepciones.\n\nNotebook reproducible y control de cobertura.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-42@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Día 42 · Día flexible · Repaso o descanso
+DESCRIPTION:Python y Pandas · Opcional\nRecupera una práctica pendiente o
+  descansa. Si dispones de 20 minutos\, explica sin mirar tus apuntes el te
+ ma que más te costó esta semana.\n\nAnota una duda para la siguiente ses
+ ión.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-43@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Día 43 · Grano de observación
+DESCRIPTION:Modelado y ETL · 60 minutos\nImagina dos capturas diarias y va
+ rias ofertas por tienda. Distingue producto\, oferta\, publicación y obse
+ rvación.\n\nDefinición de una fila y tres ejemplos.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-44@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Día 44 · Esquema estrella
+DESCRIPTION:Modelado y ETL · 60 minutos\nDiseña la tabla de hechos y dime
+ nsiones del comparador. Marca claves y cardinalidades. Identifica medidas 
+ que no conviene sumar.\n\nDiagrama y diccionario mínimo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-45@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Día 45 · Historial de categorías
+DESCRIPTION:Modelado y ETL · 60 minutos\nSimula el cambio de categoría de
+  un producto. Conserva la versión histórica y asigna cada captura a la v
+ ersión correcta.\n\nEjemplo de SCD tipo 2 con vigencias.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-46@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Día 46 · Carga incremental
+DESCRIPTION:Modelado y ETL · 60 minutos\nCarga una muestra en PostgreSQL. 
+ Define la identidad del evento\, el lote y la última carga confirmada. Co
+ nsidera un evento tardío.\n\nFlujo documentado y consulta de control.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-47@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Día 47 · Repetir sin duplicar
+DESCRIPTION:Modelado y ETL · 60 minutos\nSimula un lote parcial\, repítel
+ o y procesa una corrección. Verifica cuántas filas cambian en cada paso.
+ \n\nRecuento de filas y evidencia de idempotencia.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-48@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Día 48 · Entrevista 2 · Trazabilidad
+DESCRIPTION:Modelado y ETL · 60 minutos\nExplica cómo llegar desde un pre
+ cio del informe hasta su registro original. Describe qué ocurre si una ti
+ enda deja de responder.\n\nDefensa de cinco minutos y dos pruebas de acept
+ ación.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-49@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Día 49 · Día flexible · Repaso o descanso
+DESCRIPTION:Modelado y ETL · Opcional\nRecupera una práctica pendiente o 
+ descansa. Si dispones de 20 minutos\, explica sin mirar tus apuntes el tem
+ a que más te costó esta semana.\n\nAnota una duda para la siguiente sesi
+ ón.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-50@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Día 50 · Alcance del prototipo
+DESCRIPTION:Portafolio de precios · 60 minutos\nElige una categoría y dos
+  fuentes. Documenta permisos y frecuencia permitida. Usa las muestras fict
+ icias mientras no se confirme el acceso.\n\nFicha de alcance y decisión s
+ obre cada fuente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-51@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Día 51 · Captura RAW
+DESCRIPTION:Portafolio de precios · 60 minutos\nGuarda una muestra sin mod
+ ificar. Registra tienda\, instante\, origen\, lote y estado de la captura.
+  Simula una falla de acceso.\n\nMuestra original y registro del lote.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-52@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Día 52 · Validación de ofertas
+DESCRIPTION:Portafolio de precios · 60 minutos\nAplica las reglas del note
+ book a la muestra. Separa errores\, productos distintos y días sin pareja
+ .\n\nIndicador de cobertura y ejemplos de rechazo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-53@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Día 53 · PostgreSQL · integración
+DESCRIPTION:Portafolio de precios · 60 minutos\nCarga las observaciones v
+ álidas y conserva el vínculo con el origen. Repite la carga antes de act
+ ualizar el informe.\n\nConteos antes y después y una observación rastrea
+ ble.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-54@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Día 54 · Tablero de precios
+DESCRIPTION:Portafolio de precios · 60 minutos\nConstruye una página de P
+ ower BI con comparación por fecha\, disponibilidad publicada\, diferencia
+  y cobertura.\n\nUna página con filtros y definiciones de indicadores.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-55@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Día 55 · Demostración del proyecto
+DESCRIPTION:Portafolio de precios · 60 minutos\nExplica el ciclo completo 
+ desde la fuente al informe. Separa las conclusiones válidas sobre ofertas
+  de las que exigirían ventas reales.\n\nDemostración breve y resumen de 
+ una página.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-56@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Día 56 · Día flexible · Repaso o descanso
+DESCRIPTION:Portafolio de precios · Opcional\nRecupera una práctica pendi
+ ente o descansa. Si dispones de 20 minutos\, explica sin mirar tus apuntes
+  el tema que más te costó esta semana.\n\nAnota una duda para la siguien
+ te sesión.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-57@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Día 57 · Simulación · caso nuevo
+DESCRIPTION:Selección y entrevista · 60 minutos\nUna agencia tiene Q4000 
+ en enero y Q5000 en febrero. En enero pagó Q3000. En febrero pagó Q2100 
+ y Q1700\, con Q900 pendientes. Otra agencia tiene Q1500 cada mes sin pagos
+ . Construye el cierre desde cero.\n\nConsulta\, control independiente y re
+ comendación.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-58@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Día 58 · Revisión de errores
+DESCRIPTION:Selección y entrevista · 60 minutos\nCompara tus resultados d
+ el día 57 con un cálculo manual. Cambia un importe y comprueba qué indi
+ cadores deberían variar.\n\nLista de errores\, causas y correcciones.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-59@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Día 59 · Defensa del portafolio
+DESCRIPTION:Selección y entrevista · 60 minutos\nPresenta en cinco minuto
+ s el problema\, la arquitectura\, un hallazgo y una limitación. Practica 
+ qué harías si una fuente falla.\n\nGuion y respuestas a tres objeciones.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:analista-2026-12-26-60@future.invalid
+DTSTAMP:20261226T080000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Día 60 · Entrevista y reevaluación
+DESCRIPTION:Selección y entrevista · 60 minutos\nRevisa las nueve compete
+ ncias iniciales. Distingue lo que ya resuelves sin ayuda de lo que requier
+ e guía. Defiende una decisión con cifras.\n\nAutoevaluación de 0 a 5 co
+ n evidencias y tres prioridades para el siguiente mes.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,10 @@
+.clave-local
+.env*
+*.pem
+*.key
+*.log
+*.dump
+*.sql.gz
+backups/
+privado/
+__pycache__/

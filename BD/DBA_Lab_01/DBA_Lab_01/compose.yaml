@@ -1,0 +1,28 @@
+name: oscar-dba-lab01
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD_FILE: /run/secrets/clave
+      MYSQL_ROOT_HOST: localhost
+      MYSQL_DATABASE: academia_dba
+    secrets:
+      - clave
+    volumes:
+      - registros:/var/lib/mysql
+      - ./init:/docker-entrypoint-initdb.d:ro
+    networks: [privada]
+    healthcheck:
+      test: ["CMD", "mysqladmin", "--protocol=tcp", "--host=127.0.0.1", "--silent", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 45s
+volumes:
+  registros:
+networks:
+  privada:
+    internal: true
+secrets:
+  clave:
+    file: ./.clave-local
